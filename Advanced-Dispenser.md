@@ -17,9 +17,9 @@
 
 `aimingStatus(): number` returns angle between current aim and target aim
 
-`setForce(force:number): bool, string` sets current force, returns false and error message if given value was too high or too low, otherwise true
+`setForce(force:number): bool, string` sets current force, returns false and an error message if given value was too high or too low, otherwise true
 
-`setSpread(spread:number): bool, string`  sets current spread, returns false and error message if given value was too high or too low, otherwise true
+`setSpread(spread:number): bool, string`  sets current spread, returns false and an error message if given value was too high or too low, otherwise true
 
 `getMinSpread(): number` returns minimum aplicable spread
 
