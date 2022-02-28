@@ -13,7 +13,7 @@
 ***
 `aim(yaw:number, pitch:number)` sets target aim for the dispenser
 
-`isAligned(): bool` returns if dispenser is aligned i.e. current aim is equa to target aim
+`isAligned(): bool` returns true if current aim is equal to target aim
 
 `aimpingStatus(): number` returns angle between current aim and target aim
 
