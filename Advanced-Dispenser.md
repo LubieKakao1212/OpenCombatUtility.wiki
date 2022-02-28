@@ -1,4 +1,15 @@
-### Advanced Dispenser Methods
+## Dispenser Types
+***
+`Dropper` always shoots items, can only set aim
+
+`Dispenser` can only set aim
+
+`Dispenser (Tier 2)`
+
+`Dispenser (Tier 3)`
+
+
+## Advanced Dispenser Methods
 ***
 `aim(yaw:number, pitch:number)` sets target aim for the dispenser
 
