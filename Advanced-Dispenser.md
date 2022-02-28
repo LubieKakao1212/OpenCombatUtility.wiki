@@ -1,2 +1,3 @@
 ### Advanced Dispenser Methods
 ***
+`dispense()`
