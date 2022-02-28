@@ -1,2 +1,2 @@
-#### dvanced Dispenser Methods
+### Advanced Dispenser Methods
 ***
