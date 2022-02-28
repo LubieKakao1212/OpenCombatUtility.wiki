@@ -15,7 +15,7 @@
 
 `isAligned(): bool` returns true if current aim is equal to target aim
 
-`aimpingStatus(): number` returns angle between current aim and target aim
+`aimingStatus(): number` returns angle between current aim and target aim
 
 `setForce(force:number): bool, string` sets current force, returns false and error message if given value was to high or to low, otherwise false
 
