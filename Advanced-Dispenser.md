@@ -27,8 +27,9 @@
 
 `dispense()` dispenses an item from inventory
 
-## NBT based dispenser configuration (not available in 1.12.2)
+## NBT based dispenser configuration
 ***
+This feature is not available in 1.12.2
 Any item with a specific nbt tag will be recognised as a dispenser.
 
 Required nbt structure:
