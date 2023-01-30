@@ -27,3 +27,21 @@
 
 `dispense()` dispenses an item from inventory
 
+## NBT based dispenser configuration (not available in 1.12.2)
+***
+Any item with a specific nbt tag will be recognised as a dispenser.
+
+Required nbt structure:
+- Dispenser
+  - Mapping: String
+  - Spread: double or an array containing two doubles
+  - Force: double
+  - Speed: double
+
+Avialable mappings:
+- opencu:dispenser
+- opencu:dropper
+
+Spread can be constant (double) or configurable (double array)
+
+Speed is alignment speed in degrees per second
