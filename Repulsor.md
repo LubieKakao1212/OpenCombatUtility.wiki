@@ -2,9 +2,10 @@
 ***
 All methods return either true when no errors occur or false and error message
 
-`recalibrate(mode:int)` sets pulse type and resets all other settings. <br/>
-0 - point pulse, pushes or pulls Entities relative to a point <br/>
-1 - vector pulse, pushes Entities in a specific direction
+`recalibrate(mode:int)`/`recalibrateById(modeId:string)` sets pulse type and resets all other settings. <br/>
+0 / `opencu:repulsor` - point pulse, pushes or pulls Entities relative to a point <br/>
+1 / `opencu:vector` - vector pulse, pushes Entities in a specific direction  
+2 / `opencu:stasis` - stasis pulse, slows down Entities in range 
 
 `setRadius(radius:number)` sets the radius of each pulse, increased radius increases power usage
 
