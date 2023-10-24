@@ -1,5 +1,5 @@
 ## Description
-Advanced Dispenser is highly configurable extension of the vanilla dispenser. Composes of a 
+Advanced Dispenser is highly configurable extension of the vanilla dispenser. Composes of a Dispenser Frame block, and a "dispenser" item which needs to be put inside the GUI of the dispenser.
 It requires power to operate. See [Version Differences](https://github.com/LubieKakao1212/OpenCombatUtility/wiki#1122) for more info
 
 ## Dispenser Types
