@@ -1,3 +1,7 @@
+### Description
+***
+Repulsor is a device which can be used to pull, push or move entities around. It requires power to operate.
+
 ### Repulsor component methods
 ***
 All methods return either true when no errors occur or false and error message
