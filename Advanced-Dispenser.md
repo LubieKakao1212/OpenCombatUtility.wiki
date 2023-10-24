@@ -1,3 +1,7 @@
+## Description
+
+It requires power to operate. See [Version Differences](https://github.com/LubieKakao1212/OpenCombatUtility/wiki#1122) for more info
+
 ## Dispenser Types
 ***
 `Dropper` always shoots items, can only set aim
