@@ -9,8 +9,8 @@
 #### Version Differences
 ***
 
-#### 1.12.2
+##### 1.12.2
 Devices use OpenComputers internal power system.
-#### 1.18.2
+##### 1.18.2
 Devices use FE/RF which must be supplied externally.
 
