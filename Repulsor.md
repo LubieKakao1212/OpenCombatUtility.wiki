@@ -1,6 +1,6 @@
 ### Description
 ***
-Repulsor is a device which can be used to pull, push or move entities around. It requires power to operate.
+Repulsor is a device which can be used to pull, push or move entities around. It requires power to operate. See [Version Differences](https://github.com/LubieKakao1212/OpenCombatUtility/wiki#1122) for more info
 
 ### Repulsor component methods
 ***
