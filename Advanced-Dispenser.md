@@ -1,5 +1,5 @@
 ## Description
-
+Advanced Dispenser is highly configurable extension of the vanilla dispenser. Composes of a 
 It requires power to operate. See [Version Differences](https://github.com/LubieKakao1212/OpenCombatUtility/wiki#1122) for more info
 
 ## Dispenser Types
