@@ -1,3 +1,5 @@
+## This wiki is only for versions before 2.0.0-preview
+
 ### Welcome to OpenCombatUtility Wiki
 
 #### Content list
